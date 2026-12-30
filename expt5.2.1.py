@@ -1,3 +1,4 @@
+# calculating factorial of number using non recursion method 
 def find_factorial(n):
     if n <= 0:
         return False
